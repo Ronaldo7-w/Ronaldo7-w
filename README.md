@@ -46,9 +46,10 @@ My journey in Computer Information Systems has led me to develop a passion for C
 
 ### Cloud Platforms
 <div>
-    <img src="https://img.shields.io/badge/-AWS-232F3E?&style=for-the-badge&logo=amazon-aws&logoColor=white" />
     <img src="https://img.shields.io/badge/-Microsoft_Azure-0078D4?&style=for-the-badge&logo=microsoft-azure&logoColor=white" />
     <img src="https://img.shields.io/badge/-Microsoft_365-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" />
+    <img src="https://img.shields.io/badge/-Amazon_Web_Services-232F3E?&style=for-the-badge&logo=amazonaws&logoColor=FF9900" />
+    <img src="https://img.shields.io/badge/-Google_Cloud_Platform-4285F4?&style=for-the-badge&logo=googlecloud&logoColor=white" />
 </div>
 
 ### Identity and Access Management (IAM) Tools
